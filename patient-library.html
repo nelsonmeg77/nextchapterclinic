@@ -69,7 +69,7 @@ article {
   padding: 40px 48px 32px; box-shadow: 0 1px 2px rgba(38,51,42,.06), 0 8px 24px rgba(38,51,42,.05);
 }
 .eyebrow { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--sage); font-weight: 700; margin: 0 0 8px; }
-article h1 { font-family: var(--display); font-weight: 600; font-size: 38px; line-height: 1.1; margin: 0 0 14px; text-wrap: balance; color: var(--ink); }
+article .ht { font-family: var(--display); font-weight: 600; font-size: 38px; line-height: 1.1; margin: 0 0 14px; text-wrap: balance; color: var(--ink); }
 article h2 { font-family: var(--display); font-weight: 600; font-size: 24px; margin: 28px 0 8px; color: var(--sage); text-wrap: balance; }
 article h3 { font-size: 15px; font-weight: 700; margin: 18px 0 6px; }
 article p, article li { max-width: 68ch; }
@@ -96,7 +96,7 @@ td:empty::after { content: "\00a0"; }
   nav.index { display: none; }
   .picker { display: block; }
   article { padding: 26px 20px 22px; }
-  article h1 { font-size: 30px; }
+  article .ht { font-size: 30px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   article { animation: in .18s ease-out; }
@@ -106,7 +106,7 @@ td:empty::after { content: "\00a0"; }
 
 <div class="wrap">
   <header class="top">
-    <p class="brand">Next Chapter Clinic<small>Patient handout library</small></p>
+    <h1 class="brand">Next Chapter Clinic<small>Patient handout library</small></h1>
     <a href="https://nextchapterclinic.com" class="back-link">← Back to website</a>
     <span class="meta">22 handouts</span>
   </header>
@@ -118,11 +118,11 @@ td:empty::after { content: "\00a0"; }
       <label for="pick">Handout</label>
       <select id="pick"><optgroup label="Hormone therapy"><option value="estradiol">01 · Estradiol (Estrogen Therapy)</option><option value="progesterone">02 · Progesterone</option><option value="combination-hormone-products">03 · Combination Hormone Products</option><option value="vaginal-estrogen">04 · Vaginal Estrogen and Vaginal Health</option></optgroup><optgroup label="Non-hormonal &amp; testosterone"><option value="veozah">05 · Veozah (Fezolinetant)</option><option value="lynkuet">06 · Lynkuet (Elinzanetant)</option><option value="ssri-snri">07 · SSRIs and SNRIs for Hot Flashes and Mood</option><option value="gabapentin">08 · Gabapentin for Hot Flashes and Sleep</option><option value="oxybutynin">09 · Oxybutynin for Hot Flashes</option></optgroup><optgroup label="Low desire"><option value="testosterone">10 · Testosterone Gel for Women</option><option value="flibanserin">21 · Addyi (Flibanserin) for Low Desire</option><option value="bremelanotide">22 · Vyleesi (Bremelanotide) for Low Desire</option></optgroup><optgroup label="Weight care (GLP-1)"><option value="glp1-wegovy-zepbound">11 · GLP-1 Medications (Wegovy and Zepbound)</option><option value="compounded-glp1">12 · Compounded GLP-1 Medication</option></optgroup><optgroup label="Hair loss"><option value="minoxidil">13 · Minoxidil for Hair Loss</option><option value="spironolactone">14 · Spironolactone</option><option value="finasteride">15 · Finasteride for Hair Loss</option></optgroup><optgroup label="Lifestyle"><option value="nutrition-protein">16 · Nutrition and Protein in Midlife</option><option value="strength-bone-health">17 · Strength Training and Bone Health</option><option value="sleep-hot-flash-tips">18 · Sleep and Hot Flash Tips</option><option value="mood-brain-fog-stress">19 · Mood, Brain Fog, and Stress</option></optgroup><optgroup label="Resources"><option value="michigan-resources">23 · Finding Care in Michigan</option></optgroup></select>
     </div>
-    <article id="h-estradiol" data-id="estradiol" hidden><p class="eyebrow">Handout 01 · Next Chapter Clinic</p><h1>Estradiol (Estrogen Therapy)</h1>
+    <article id="h-estradiol" data-id="estradiol" hidden><p class="eyebrow">Handout 01 · Next Chapter Clinic</p><h2 class="ht">Estradiol (Estrogen Therapy)</h2>
 <p>Estradiol replaces the estrogen your ovaries make less of in
 perimenopause and menopause. It is the most effective treatment for hot
 flashes and night sweats, and it protects your bones.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="estradiol-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Hot flashes and night sweats</li>
 <li>Sleep that is broken by night sweats</li>
@@ -131,13 +131,13 @@ flashes and night sweats, and it protects your bones.</p>
 <li>Many women also notice better mood, less joint aching, and clearer
 thinking</li>
 </ul>
-<h2 id="if-you-still-have-your-uterus">If you still have your
+<h2 id="estradiol-if-you-still-have-your-uterus">If you still have your
 uterus</h2>
 <p>You must also use progesterone (or have a hormonal IUD). Estrogen
 alone can thicken the lining of the uterus and raise the risk of uterine
 cancer. Progesterone prevents this. <strong>Never stop your progesterone
 while you are still using estrogen.</strong></p>
-<h2 id="how-to-use-it">How to use it</h2>
+<h2 id="estradiol-how-to-use-it">How to use it</h2>
 <div class="tw"><table>
 
 <thead>
@@ -177,7 +177,7 @@ can leave it in during sex.</td>
 </tr>
 </tbody>
 </table></div>
-<h3 id="if-you-miss-a-dose">If you miss a dose</h3>
+<h3 id="estradiol-if-you-miss-a-dose">If you miss a dose</h3>
 <ul>
 <li><strong>Patch:</strong> put on a new patch as soon as you remember,
 then go back to your usual change days.</li>
@@ -186,7 +186,7 @@ same day. If it’s already the next day, skip it. Don’t double up.</li>
 <li><strong>Patch fell off:</strong> put on a new one and keep your
 usual schedule.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="estradiol-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <div class="tw"><table>
 
@@ -215,7 +215,7 @@ difference</h2>
 </tr>
 </tbody>
 </table></div>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="estradiol-common-side-effects">Common side effects</h2>
 <p>These are most common in the first 1–3 months and usually settle on
 their own:</p>
 <ul>
@@ -228,7 +228,7 @@ their own:</p>
 </ul>
 <p>If a side effect doesn’t improve after 2–3 months, let us know.
 Changing the dose or form often fixes it.</p>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="estradiol-when-to-get-help">When to get help</h2>
 <p><strong>Call 911 for:</strong></p>
 <ul>
 <li>Chest pain or sudden shortness of breath</li>
@@ -248,7 +248,7 @@ months on daily progesterone</li>
 <li>A new breast lump or nipple discharge</li>
 <li>Side effects that don’t settle after 2–3 months</li>
 </ul>
-<h2 id="tips">Tips</h2>
+<h2 id="estradiol-tips">Tips</h2>
 <ul>
 <li>Avoid lotion or oil where you put your patch. Baby oil removes
 leftover adhesive.</li>
@@ -263,11 +263,11 @@ dry fully and cover the area.</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-progesterone" data-id="progesterone" hidden><p class="eyebrow">Handout 02 · Next Chapter Clinic</p><h1>Progesterone</h1>
+</div></article><article id="h-progesterone" data-id="progesterone" hidden><p class="eyebrow">Handout 02 · Next Chapter Clinic</p><h2 class="ht">Progesterone</h2>
 <p>If you still have your uterus and use estrogen, you also need
 progesterone. It keeps the lining of the uterus thin and protects you
 from uterine cancer. Many women find it also helps them sleep.</p>
-<h2 id="what-it-does">What it does</h2>
+<h2 id="progesterone-what-it-does">What it does</h2>
 <ul>
 <li>Protects the lining of your uterus while you use estrogen</li>
 <li>Micronized progesterone (Prometrium) often improves sleep and can
@@ -276,7 +276,7 @@ ease anxiety</li>
 </ul>
 <p><strong>Never stop your progesterone while you are still using
 estrogen</strong>, unless we have talked about it first.</p>
-<h2 id="your-options">Your options</h2>
+<h2 id="progesterone-your-options">Your options</h2>
 <div class="tw"><table>
 
 <thead>
@@ -316,7 +316,7 @@ control</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="what-to-expect-with-bleeding">What to expect with bleeding</h2>
+<h2 id="progesterone-what-to-expect-with-bleeding">What to expect with bleeding</h2>
 <ul>
 <li><strong>Monthly (cyclic) schedule:</strong> a period-like bleed
 usually comes a few days after your progesterone days end. This is
@@ -324,14 +324,14 @@ expected.</li>
 <li><strong>Every-night (continuous) schedule:</strong> light, irregular
 spotting is common in the first 3–6 months, then usually stops.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="progesterone-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <ul>
 <li>Sleep often improves within the first 1–2 weeks with micronized
 progesterone.</li>
 <li>Bleeding patterns usually settle by 3–6 months.</li>
 </ul>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="progesterone-common-side-effects">Common side effects</h2>
 <ul>
 <li>Drowsiness or dizziness (take at bedtime)</li>
 <li>Breast tenderness</li>
@@ -339,7 +339,7 @@ progesterone.</li>
 <li>Mood changes in some women. Tell us if you feel low or irritable;
 another form often works better.</li>
 </ul>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="progesterone-when-to-get-help">When to get help</h2>
 <p><strong>Call 911 for</strong> chest pain, sudden shortness of breath,
 or signs of stroke.</p>
 <p><strong>Message us in the portal for:</strong></p>
@@ -347,7 +347,7 @@ or signs of stroke.</p>
 <li>Bleeding heavier than a period</li>
 <li>Mood changes that worry you</li>
 </ul>
-<h2 id="tips">Tips</h2>
+<h2 id="progesterone-tips">Tips</h2>
 <ul>
 <li>Take Prometrium at bedtime, not before driving.</li>
 <li>If you have a peanut allergy, tell us before starting
@@ -358,11 +358,11 @@ Prometrium.</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-combination-hormone-products" data-id="combination-hormone-products" hidden><p class="eyebrow">Handout 03 · Next Chapter Clinic</p><h1>Combination Hormone Products</h1>
+</div></article><article id="h-combination-hormone-products" data-id="combination-hormone-products" hidden><p class="eyebrow">Handout 03 · Next Chapter Clinic</p><h2 class="ht">Combination Hormone Products</h2>
 <p>Combination products put estrogen and uterine protection in one pill
 or patch, so you only need one medication. They are for women who still
 have their uterus.</p>
-<h2 id="what-they-can-help-with">What they can help with</h2>
+<h2 id="combination-hormone-products-what-they-can-help-with">What they can help with</h2>
 <ul>
 <li>Hot flashes and night sweats</li>
 <li>Sleep, mood, and joint aches</li>
@@ -371,7 +371,7 @@ have their uterus.</p>
 <li>Protection of the uterine lining is built in, so you do
 <strong>not</strong> need a separate progesterone</li>
 </ul>
-<h2 id="your-options">Your options</h2>
+<h2 id="combination-hormone-products-your-options">Your options</h2>
 <div class="tw"><table>
 
 <thead>
@@ -426,18 +426,18 @@ body-identical progesterone.</td>
 </tr>
 </tbody>
 </table></div>
-<h3 id="using-a-patch">Using a patch</h3>
+<h3 id="combination-hormone-products-using-a-patch">Using a patch</h3>
 <p>Apply to clean, dry skin on the lower belly or upper buttock. Press
 for 10 seconds. Change it on the same days each week, and use a new spot
 each time.</p>
-<h3 id="if-you-miss-a-dose">If you miss a dose</h3>
+<h3 id="combination-hormone-products-if-you-miss-a-dose">If you miss a dose</h3>
 <ul>
 <li><strong>Tablet or capsule:</strong> take it when you remember the
 same day. If it’s already the next day, skip it. Don’t double up.</li>
 <li><strong>Patch:</strong> put on a new one as soon as you remember,
 then go back to your usual days.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="combination-hormone-products-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <div class="tw"><table>
 
@@ -466,7 +466,7 @@ difference</h2>
 </tr>
 </tbody>
 </table></div>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="combination-hormone-products-common-side-effects">Common side effects</h2>
 <p>Most common in the first 1–3 months and usually settle:</p>
 <ul>
 <li>Breast tenderness</li>
@@ -475,7 +475,7 @@ difference</h2>
 <li>Spotting or irregular bleeding</li>
 <li>Skin irritation under a patch</li>
 </ul>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="combination-hormone-products-when-to-get-help">When to get help</h2>
 <p><strong>Call 911 for:</strong> chest pain, sudden shortness of
 breath, or sudden weakness, numbness, facial droop, trouble speaking, or
 vision loss.</p>
@@ -488,7 +488,7 @@ months</li>
 <li>A new breast lump</li>
 <li>Side effects that don’t settle after 2–3 months</li>
 </ul>
-<h2 id="tips">Tips</h2>
+<h2 id="combination-hormone-products-tips">Tips</h2>
 <ul>
 <li>Take your tablet at the same time each day. Bijuva works best taken
 with an evening meal.</li>
@@ -500,12 +500,12 @@ your potassium.</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-vaginal-estrogen" data-id="vaginal-estrogen" hidden><p class="eyebrow">Handout 04 · Next Chapter Clinic</p><h1>Vaginal Estrogen and Vaginal Health</h1>
+</div></article><article id="h-vaginal-estrogen" data-id="vaginal-estrogen" hidden><p class="eyebrow">Handout 04 · Next Chapter Clinic</p><h2 class="ht">Vaginal Estrogen and Vaginal Health</h2>
 <p>Low-dose vaginal estrogen treats dryness, burning, painful sex, and
 frequent urinary symptoms caused by low estrogen. This is called
 genitourinary syndrome of menopause (GSM). It works locally, so very
 little reaches the rest of your body.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="vaginal-estrogen-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Vaginal dryness, burning, or itching</li>
 <li>Pain or discomfort with sex</li>
@@ -515,7 +515,7 @@ little reaches the rest of your body.</p>
 <p>Unlike hot flashes, these symptoms usually don’t go away on their
 own. They tend to get worse over time without treatment. Vaginal
 estrogen is safe to use long term.</p>
-<h2 id="your-options">Your options</h2>
+<h2 id="vaginal-estrogen-your-options">Your options</h2>
 <div class="tw"><table>
 
 <thead>
@@ -560,17 +560,17 @@ with any option above.</td>
 </tr>
 </tbody>
 </table></div>
-<h3 id="tips-for-using-cream">Tips for using cream</h3>
+<h3 id="vaginal-estrogen-tips-for-using-cream">Tips for using cream</h3>
 <ul>
 <li>A small amount of cream can also be rubbed on the vulva (outer area)
 for burning or irritation.</li>
 <li>Use it at bedtime so it stays in place.</li>
 <li>Pick the same days each week, such as Monday and Thursday.</li>
 </ul>
-<h3 id="if-you-miss-a-dose">If you miss a dose</h3>
+<h3 id="vaginal-estrogen-if-you-miss-a-dose">If you miss a dose</h3>
 <p>Use it the next night, then go back to your usual days. Don’t double
 up.</p>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="vaginal-estrogen-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <div class="tw"><table>
 <thead>
@@ -596,20 +596,20 @@ difference</h2>
 </table></div>
 <p>Keep using it even after you feel better, because symptoms return if
 you stop.</p>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="vaginal-estrogen-common-side-effects">Common side effects</h2>
 <ul>
 <li>Mild vaginal irritation or discharge at first</li>
 <li>Light spotting (uncommon)</li>
 <li>Breast tenderness (rare at these low doses)</li>
 </ul>
-<h2 id="do-i-need-progesterone">Do I need progesterone?</h2>
+<h2 id="vaginal-estrogen-do-i-need-progesterone">Do I need progesterone?</h2>
 <p>No. At these low doses, vaginal estrogen doesn’t need progesterone,
 even if you have your uterus.</p>
-<h2 id="what-about-breast-cancer">What about breast cancer?</h2>
+<h2 id="vaginal-estrogen-what-about-breast-cancer">What about breast cancer?</h2>
 <p>Vaginal estrogen at these doses has not been shown to raise breast
 cancer risk. If you’ve had breast cancer, we’ll talk with your
 oncologist before you start.</p>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="vaginal-estrogen-when-to-get-help">When to get help</h2>
 <p><strong>Message us in the portal for:</strong></p>
 <ul>
 <li>Any vaginal bleeding after menopause</li>
@@ -622,18 +622,18 @@ kidney infection, so seek care the same day)</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-veozah" data-id="veozah" hidden><p class="eyebrow">Handout 05 · Next Chapter Clinic</p><h1>Veozah (Fezolinetant)</h1>
+</div></article><article id="h-veozah" data-id="veozah" hidden><p class="eyebrow">Handout 05 · Next Chapter Clinic</p><h2 class="ht">Veozah (Fezolinetant)</h2>
 <p>Veozah is a non-hormonal pill for moderate to severe hot flashes and
 night sweats. It works on the brain’s temperature-control center, which
 becomes overactive when estrogen drops.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="veozah-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Hot flashes and night sweats</li>
 <li>Sleep that is broken by night sweats</li>
 </ul>
 <p>Veozah does not treat vaginal dryness or protect your bones the way
 estrogen does.</p>
-<h2 id="how-to-take-it">How to take it</h2>
+<h2 id="veozah-how-to-take-it">How to take it</h2>
 <ul>
 <li>1 tablet once a day, at about the same time each day</li>
 <li>With or without food</li>
@@ -642,7 +642,7 @@ estrogen does.</p>
 same day. If it’s already the next day, skip it. Don’t take two in one
 day.</li>
 </ul>
-<h2 id="liver-blood-tests-are-required">Liver blood tests are
+<h2 id="veozah-liver-blood-tests-are-required">Liver blood tests are
 required</h2>
 <p>In rare cases, Veozah can cause serious liver injury. To catch
 problems early, you need blood tests:</p>
@@ -653,21 +653,21 @@ problems early, you need blood tests:</p>
 </ul>
 <p>We’ll send the lab orders and remind you. If tests are not done on
 time, we can’t send your refill.</p>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="veozah-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <p>Many women notice fewer hot flashes within the first week. The full
 effect usually shows by 4–12 weeks.</p>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="veozah-common-side-effects">Common side effects</h2>
 <ul>
 <li>Stomach pain or diarrhea</li>
 <li>Trouble sleeping</li>
 <li>Back pain</li>
 </ul>
-<h2 id="medicines-to-check-first">Medicines to check first</h2>
+<h2 id="veozah-medicines-to-check-first">Medicines to check first</h2>
 <p>Some medicines change how your body clears Veozah and can’t be taken
 with it. Tell us and your pharmacist before starting any new medicine,
 including antibiotics, acid reducers, and antidepressants.</p>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="veozah-when-to-get-help">When to get help</h2>
 <p><strong>Stop Veozah and message us right away, and get your labs
 within 1 business day, if you notice:</strong></p>
 <ul>
@@ -682,18 +682,18 @@ in the upper right side of your belly with fever or yellow skin.</p>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-lynkuet" data-id="lynkuet" hidden><p class="eyebrow">Handout 06 · Next Chapter Clinic</p><h1>Lynkuet (Elinzanetant)</h1>
+</div></article><article id="h-lynkuet" data-id="lynkuet" hidden><p class="eyebrow">Handout 06 · Next Chapter Clinic</p><h2 class="ht">Lynkuet (Elinzanetant)</h2>
 <p>Lynkuet is a non-hormonal capsule for moderate to severe hot flashes
 and night sweats. It calms the brain’s temperature-control center, and
 many women find it also helps them sleep.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="lynkuet-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Hot flashes and night sweats</li>
 <li>Sleep that is broken by night sweats</li>
 </ul>
 <p>Lynkuet does not treat vaginal dryness or protect your bones the way
 estrogen does.</p>
-<h2 id="how-to-take-it">How to take it</h2>
+<h2 id="lynkuet-how-to-take-it">How to take it</h2>
 <ul>
 <li>Take both capsules together once a day at bedtime</li>
 <li>With or without food</li>
@@ -701,17 +701,17 @@ estrogen does.</p>
 <li><strong>Missed dose:</strong> skip it and take your next dose at
 bedtime the following night. Don’t double up.</li>
 </ul>
-<h2 id="before-you-start">Before you start</h2>
+<h2 id="lynkuet-before-you-start">Before you start</h2>
 <ul>
 <li>We check a liver blood test before you begin.</li>
 <li>If there’s any chance you could become pregnant, you need reliable
 birth control while taking Lynkuet and for 2 weeks after stopping.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="lynkuet-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <p>Many women notice fewer hot flashes and better sleep within the first
 1–2 weeks. The full effect usually shows by 12 weeks.</p>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="lynkuet-common-side-effects">Common side effects</h2>
 <ul>
 <li>Sleepiness or tiredness, which is why it’s taken at bedtime</li>
 <li>Headache</li>
@@ -720,7 +720,7 @@ difference</h2>
 </ul>
 <p>Don’t drive or do anything that needs you to be alert until you know
 how Lynkuet affects you.</p>
-<h2 id="foods-and-medicines-to-avoid">Foods and medicines to avoid</h2>
+<h2 id="lynkuet-foods-and-medicines-to-avoid">Foods and medicines to avoid</h2>
 <ul>
 <li><strong>Grapefruit and grapefruit juice</strong> can raise the level
 of Lynkuet in your blood.</li>
@@ -729,7 +729,7 @@ wort change how your body clears Lynkuet. Tell us and your pharmacist
 before starting any new medicine or supplement.</li>
 <li>Alcohol and sleep aids can add to the drowsiness.</li>
 </ul>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="lynkuet-when-to-get-help">When to get help</h2>
 <p><strong>Stop Lynkuet and message us right away if you
 notice:</strong></p>
 <ul>
@@ -743,17 +743,17 @@ in the upper right side of your belly with fever or yellow skin.</p>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-ssri-snri" data-id="ssri-snri" hidden><p class="eyebrow">Handout 07 · Next Chapter Clinic</p><h1>SSRIs and SNRIs for Hot Flashes and Mood</h1>
+</div></article><article id="h-ssri-snri" data-id="ssri-snri" hidden><p class="eyebrow">Handout 07 · Next Chapter Clinic</p><h2 class="ht">SSRIs and SNRIs for Hot Flashes and Mood</h2>
 <p>These medicines are best known for treating depression and anxiety,
 but at low doses they also reduce hot flashes. They’re a good choice if
 you can’t or prefer not to use hormones, or if you want help with mood
 and hot flashes at the same time.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="ssri-snri-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Hot flashes and night sweats (usually a 50–65% reduction)</li>
 <li>Low mood, irritability, and anxiety</li>
 </ul>
-<h2 id="your-options">Your options</h2>
+<h2 id="ssri-snri-your-options">Your options</h2>
 <div class="tw"><table>
 
 <thead>
@@ -794,7 +794,7 @@ with us.</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="how-to-take-it">How to take it</h2>
+<h2 id="ssri-snri-how-to-take-it">How to take it</h2>
 <ul>
 <li>Take it at the same time every day, with or without food.</li>
 <li>If it upsets your stomach, take it with food. If it makes you
@@ -807,7 +807,7 @@ up.</li>
 dizziness, irritability, flu-like feelings, and “brain zaps.” We’ll
 taper the dose if you want to stop.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="ssri-snri-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <div class="tw"><table>
 <thead>
@@ -827,7 +827,7 @@ difference</h2>
 </tr>
 </tbody>
 </table></div>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="ssri-snri-common-side-effects">Common side effects</h2>
 <p>Most improve within the first 2 weeks:</p>
 <ul>
 <li>Nausea or upset stomach</li>
@@ -837,12 +837,12 @@ difference</h2>
 <li>Lower sex drive or trouble reaching orgasm (tell us, because this
 can often be managed)</li>
 </ul>
-<h2 id="medicines-to-check-first">Medicines to check first</h2>
+<h2 id="ssri-snri-medicines-to-check-first">Medicines to check first</h2>
 <p>Tell us and your pharmacist about all your medicines, including
 over-the-counter and supplements. Some can interact, including tramadol,
 triptans for migraine, St. John’s wort, other antidepressants, blood
 thinners, and tamoxifen.</p>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="ssri-snri-when-to-get-help">When to get help</h2>
 <p><strong>Call or text 988, or call 911 if you are in danger, if you
 have:</strong></p>
 <ul>
@@ -865,16 +865,16 @@ or stiffness, or heavy sweating (signs of serotonin syndrome)</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-gabapentin" data-id="gabapentin" hidden><p class="eyebrow">Handout 08 · Next Chapter Clinic</p><h1>Gabapentin for Hot Flashes and Sleep</h1>
+</div></article><article id="h-gabapentin" data-id="gabapentin" hidden><p class="eyebrow">Handout 08 · Next Chapter Clinic</p><h2 class="ht">Gabapentin for Hot Flashes and Sleep</h2>
 <p>Gabapentin is a non-hormonal medicine that reduces hot flashes and
 night sweats. Because it causes drowsiness, it’s especially helpful if
 night sweats are waking you up.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="gabapentin-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Night sweats and hot flashes</li>
 <li>Falling and staying asleep</li>
 </ul>
-<h2 id="how-to-take-it">How to take it</h2>
+<h2 id="gabapentin-how-to-take-it">How to take it</h2>
 <ul>
 <li>Most women start with a low dose at bedtime and increase slowly over
 1–2 weeks to reduce dizziness. Follow the schedule above.</li>
@@ -884,11 +884,11 @@ almost time for the next dose. Don’t double up.</li>
 <li><strong>Don’t stop suddenly</strong> after taking it regularly.
 We’ll lower the dose over about a week.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="gabapentin-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <p>Sleep often improves within the first few nights. Hot flashes usually
 improve over 2–4 weeks as you reach your full dose.</p>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="gabapentin-common-side-effects">Common side effects</h2>
 <p>Most are strongest in the first 1–2 weeks:</p>
 <ul>
 <li>Drowsiness</li>
@@ -898,7 +898,7 @@ improve over 2–4 weeks as you reach your full dose.</p>
 </ul>
 <p>Don’t drive or do anything that needs you to be alert until you know
 how it affects you.</p>
-<h2 id="safety">Safety</h2>
+<h2 id="gabapentin-safety">Safety</h2>
 <ul>
 <li>Avoid alcohol, because it adds to the drowsiness.</li>
 <li>Don’t combine with opioid pain medicines, benzodiazepines, or sleep
@@ -907,7 +907,7 @@ aids without talking to us. Together they can slow your breathing.</li>
 gabapentin you absorb, so take gabapentin at least 2 hours after
 them.</li>
 </ul>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="gabapentin-when-to-get-help">When to get help</h2>
 <p><strong>Call 911 for</strong> slow or shallow breathing, or being
 very hard to wake up.</p>
 <p><strong>Call or text 988</strong> for thoughts of suicide or harming
@@ -922,27 +922,27 @@ yourself.</p>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-oxybutynin" data-id="oxybutynin" hidden><p class="eyebrow">Handout 09 · Next Chapter Clinic</p><h1>Oxybutynin for Hot Flashes</h1>
+</div></article><article id="h-oxybutynin" data-id="oxybutynin" hidden><p class="eyebrow">Handout 09 · Next Chapter Clinic</p><h2 class="ht">Oxybutynin for Hot Flashes</h2>
 <p>Oxybutynin is a bladder medicine that, at low doses, also reduces hot
 flashes and sweating. It’s a non-hormonal option, and it can help if you
 also have an overactive bladder.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="oxybutynin-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Hot flashes and sweating</li>
 <li>Urinary urgency and needing to go often</li>
 </ul>
-<h2 id="how-to-take-it">How to take it</h2>
+<h2 id="oxybutynin-how-to-take-it">How to take it</h2>
 <ul>
 <li>Usually 2.5–5 mg twice a day, or as prescribed.</li>
 <li>With or without food.</li>
 <li><strong>Missed dose:</strong> take it when you remember, unless it’s
 almost time for the next dose. Don’t double up.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="oxybutynin-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <p>Hot flashes usually improve within 1–2 weeks. The full effect may
 take up to 4–6 weeks.</p>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="oxybutynin-common-side-effects">Common side effects</h2>
 <ul>
 <li>Dry mouth</li>
 <li>Constipation</li>
@@ -952,7 +952,7 @@ take up to 4–6 weeks.</p>
 </ul>
 <p>Sugar-free gum or lozenges, plenty of water, and fiber help with dry
 mouth and constipation.</p>
-<h2 id="safety">Safety</h2>
+<h2 id="oxybutynin-safety">Safety</h2>
 <ul>
 <li>Oxybutynin can affect memory and thinking, especially in women over
 65 or those taking other similar medicines. Tell us if you notice
@@ -961,7 +961,7 @@ confusion or memory changes.</li>
 exercise to avoid overheating.</li>
 <li>Alcohol can add to drowsiness.</li>
 </ul>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="oxybutynin-when-to-get-help">When to get help</h2>
 <p><strong>Seek care the same day for:</strong></p>
 <ul>
 <li>Unable to urinate</li>
@@ -979,11 +979,11 @@ in the heat</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-testosterone" data-id="testosterone" hidden><p class="eyebrow">Handout 10 · Next Chapter Clinic</p><h1>Testosterone Gel for Women</h1>
+</div></article><article id="h-testosterone" data-id="testosterone" hidden><p class="eyebrow">Handout 10 · Next Chapter Clinic</p><h2 class="ht">Testosterone Gel for Women</h2>
 <p>Women make testosterone too, and levels fall with age and menopause.
 A small daily dose of testosterone gel can restore it to the normal
 range for women and may improve low libido and other symptoms.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="testosterone-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Low sex drive, arousal, and satisfaction</li>
 <li>Some women also notice better energy, mood, and sense of
@@ -993,7 +993,7 @@ well-being</li>
 about one-tenth of the men’s dose. This is a common and accepted way to
 prescribe testosterone for women, because no product is FDA-approved for
 women in the U.S.</p>
-<h2 id="how-to-use-it">How to use it</h2>
+<h2 id="testosterone-how-to-use-it">How to use it</h2>
 <ul>
 <li>Apply your measured dose once a day, at the same time, to clean, dry
 skin on your <strong>forearm, lower abdomen, thigh, or calf</strong>.
@@ -1008,7 +1008,7 @@ day. If it’s already the next day, skip it. Don’t double up.</li>
 </ul>
 <p><strong>Your supply lasts about 10 months</strong>, because one tube
 holds many of your daily doses. Use it only as directed.</p>
-<h2 id="protect-others-from-contact">Protect others from contact</h2>
+<h2 id="testosterone-protect-others-from-contact">Protect others from contact</h2>
 <p>Testosterone gel can rub off onto children, partners, and pets
 through skin contact and cause unwanted effects in them.</p>
 <ul>
@@ -1018,7 +1018,7 @@ through skin contact and cause unwanted effects in them.</p>
 <li>Call us if a child shows early puberty signs (body hair, acne, voice
 changes) or a partner notices new acne or hair growth.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="testosterone-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <div class="tw"><table>
 
@@ -1042,7 +1042,7 @@ difference</h2>
 <p>We check a blood level 3–6 weeks after starting to make sure you’re
 in the normal range for women. If you notice no benefit by 6 months,
 we’ll stop it.</p>
-<h2 id="possible-side-effects">Possible side effects</h2>
+<h2 id="testosterone-possible-side-effects">Possible side effects</h2>
 <p>Most are mild and go away when the dose is lowered:</p>
 <ul>
 <li>Acne or oily skin</li>
@@ -1055,7 +1055,7 @@ we’ll stop it.</p>
 <li>Enlargement of the clitoris</li>
 </ul>
 <p>Voice changes may not reverse, so let us know promptly.</p>
-<h2 id="controlled-medication-rules">Controlled medication rules</h2>
+<h2 id="testosterone-controlled-medication-rules">Controlled medication rules</h2>
 <p>Testosterone is a controlled substance, so a few rules apply:</p>
 <ul>
 <li>Store it out of reach of children, ideally locked.</li>
@@ -1066,7 +1066,7 @@ every 12 months to keep getting refills.</li>
 <li>Don’t share it with anyone. Dispose of unused gel at a pharmacy
 take-back site.</li>
 </ul>
-<h2 id="other-safety-notes">Other safety notes</h2>
+<h2 id="testosterone-other-safety-notes">Other safety notes</h2>
 <ul>
 <li>Testosterone must not be used during pregnancy. If there’s any
 chance you could become pregnant, use reliable birth control.</li>
@@ -1075,19 +1075,19 @@ chance you could become pregnant, use reliable birth control.</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-glp1-wegovy-zepbound" data-id="glp1-wegovy-zepbound" hidden><p class="eyebrow">Handout 11 · Next Chapter Clinic</p><h1>GLP-1 Medications (Wegovy and Zepbound)</h1>
+</div></article><article id="h-glp1-wegovy-zepbound" data-id="glp1-wegovy-zepbound" hidden><p class="eyebrow">Handout 11 · Next Chapter Clinic</p><h2 class="ht">GLP-1 Medications (Wegovy and Zepbound)</h2>
 <p>Wegovy (semaglutide) and Zepbound (tirzepatide) are once-weekly
 injections that reduce appetite and help your body manage blood sugar.
 Along with protein-rich eating and strength training, they lead to
 meaningful, lasting weight loss for most women.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="glp1-wegovy-zepbound-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Weight loss and less “food noise”</li>
 <li>Blood sugar, blood pressure, and cholesterol</li>
 <li>Lower risk of heart attack and stroke (shown for Wegovy in people
 with heart disease)</li>
 </ul>
-<h2 id="how-to-take-it">How to take it</h2>
+<h2 id="glp1-wegovy-zepbound-how-to-take-it">How to take it</h2>
 <ul>
 <li>Inject once a week on the same day, any time of day, with or without
 food.</li>
@@ -1097,7 +1097,7 @@ week.</li>
 <li>We start at a low dose and increase every 4 weeks to help your body
 adjust. Don’t increase on your own.</li>
 </ul>
-<h3 id="if-you-miss-a-dose">If you miss a dose</h3>
+<h3 id="glp1-wegovy-zepbound-if-you-miss-a-dose">If you miss a dose</h3>
 <div class="tw"><table>
 
 <thead>
@@ -1121,13 +1121,13 @@ it’s been more than 4 days, skip it.</td>
 </table></div>
 <p>If you miss 2 or more weeks in a row, message us before your next
 dose. You may need to restart at a lower dose.</p>
-<h3 id="storage">Storage</h3>
+<h3 id="glp1-wegovy-zepbound-storage">Storage</h3>
 <ul>
 <li>Keep unused pens or vials in the refrigerator. Don’t freeze.</li>
 <li>If needed, Wegovy pens can stay at room temperature up to 28 days;
 Zepbound pens and vials up to 21 days.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="glp1-wegovy-zepbound-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <div class="tw"><table>
 
@@ -1154,7 +1154,7 @@ difference</h2>
 </table></div>
 <p>On average, women lose about 15% of body weight on Wegovy and about
 20% on Zepbound over a year and a half. Results vary.</p>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="glp1-wegovy-zepbound-common-side-effects">Common side effects</h2>
 <p>Most are mild and happen after starting or increasing a dose:</p>
 <ul>
 <li>Nausea</li>
@@ -1165,7 +1165,7 @@ difference</h2>
 <li>Hair shedding a few months in, from rapid weight loss (usually
 temporary)</li>
 </ul>
-<h3 id="tips-that-help">Tips that help</h3>
+<h3 id="glp1-wegovy-zepbound-tips-that-help">Tips that help</h3>
 <ul>
 <li>Eat smaller meals and stop when you feel satisfied, not full.</li>
 <li>Start each meal with protein. Aim for protein at every meal to
@@ -1176,7 +1176,7 @@ nausea.</li>
 <li>Avoid lying down right after eating.</li>
 <li>Do strength training 2–3 times a week.</li>
 </ul>
-<h2 id="important-safety-notes">Important safety notes</h2>
+<h2 id="glp1-wegovy-zepbound-important-safety-notes">Important safety notes</h2>
 <ul>
 <li><strong>Birth control:</strong> Zepbound can make birth control
 pills less effective. If you use the pill, switch to another method or
@@ -1193,7 +1193,7 @@ sweating, confusion.</li>
 <li>Don’t use if you or a family member has had medullary thyroid cancer
 or MEN2.</li>
 </ul>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="glp1-wegovy-zepbound-when-to-get-help">When to get help</h2>
 <p><strong>Go to the emergency department the same day for:</strong></p>
 <ul>
 <li>Severe pain in the upper belly that may spread to your back, with or
@@ -1218,13 +1218,13 @@ voice</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-compounded-glp1" data-id="compounded-glp1" hidden><p class="eyebrow">Handout 12 · Next Chapter Clinic</p><h1>Compounded GLP-1 Medication</h1>
+</div></article><article id="h-compounded-glp1" data-id="compounded-glp1" hidden><p class="eyebrow">Handout 12 · Next Chapter Clinic</p><h2 class="ht">Compounded GLP-1 Medication</h2>
 <p>You chose a compounded form of semaglutide or tirzepatide, made by a
 licensed compounding pharmacy and drawn up from a vial with a syringe.
 It works the same way as the brand-name medicine. Because you measure
 each dose yourself, getting the amount right is the most important
 part.</p>
-<h2 id="your-dosing-schedule">Your dosing schedule</h2>
+<h2 id="compounded-glp1-your-dosing-schedule">Your dosing schedule</h2>
 <p>Your dose is measured in <strong>units</strong> on a U-100 insulin
 syringe. When drawing up your dose, always use the number of units on
 the dosing schedule we give you, not the number of mg.</p>
@@ -1232,7 +1232,7 @@ the dosing schedule we give you, not the number of mg.</p>
 the number of units changes.</strong> Check the label every time, and
 message us before injecting if the strength doesn’t match your dosing
 schedule.</p>
-<h2 id="how-to-draw-up-and-inject-your-dose">How to draw up and inject
+<h2 id="compounded-glp1-how-to-draw-up-and-inject-your-dose">How to draw up and inject
 your dose</h2>
 <ol type="1">
 <li>Wash your hands. Wipe the vial’s rubber top with an alcohol
@@ -1251,7 +1251,7 @@ slowly all the way down.</li>
 <li>Put the used syringe in a sharps container. Never reuse a
 syringe.</li>
 </ol>
-<h2 id="storage">Storage</h2>
+<h2 id="compounded-glp1-storage">Storage</h2>
 <ul>
 <li>Follow the storage directions on your pharmacy label. Most
 compounded vials are kept in the refrigerator.</li>
@@ -1260,7 +1260,7 @@ beyond-use date on the label.</li>
 <li>Don’t use it if the liquid looks cloudy, discolored, or has
 particles.</li>
 </ul>
-<h2 id="what-you-should-know-about-compounded-medicines">What you should
+<h2 id="compounded-glp1-what-you-should-know-about-compounded-medicines">What you should
 know about compounded medicines</h2>
 <ul>
 <li>Compounded medicines are <strong>not FDA-approved</strong>. The FDA
@@ -1271,11 +1271,11 @@ based on your prescription.</li>
 <li>Your formula also contains vitamin B6 or B12 as an added
 ingredient.</li>
 </ul>
-<h2 id="if-you-miss-a-dose">If you miss a dose</h2>
+<h2 id="compounded-glp1-if-you-miss-a-dose">If you miss a dose</h2>
 <p>If it’s been 4 days or less, take it now. If it’s been more than 4
 days, skip it and take your next dose on your usual day. If you miss 2
 or more weeks in a row, message us before your next dose.</p>
-<h2 id="side-effects-and-safety">Side effects and safety</h2>
+<h2 id="compounded-glp1-side-effects-and-safety">Side effects and safety</h2>
 <p>Side effects, timing of results, and warning signs are the same as
 for the brand-name medicines. See the <strong>GLP-1 Medications</strong>
 handout in your packet.</p>
@@ -1286,18 +1286,18 @@ dizziness, or can’t keep fluids down.</p>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-minoxidil" data-id="minoxidil" hidden><p class="eyebrow">Handout 13 · Next Chapter Clinic</p><h1>Minoxidil for Hair Loss</h1>
+</div></article><article id="h-minoxidil" data-id="minoxidil" hidden><p class="eyebrow">Handout 13 · Next Chapter Clinic</p><h2 class="ht">Minoxidil for Hair Loss</h2>
 <p>Minoxidil lengthens the growth phase of your hair and is the most
 proven treatment for female pattern hair loss. It comes as a foam or
 liquid you apply to your scalp, or as a low-dose pill.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="minoxidil-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Slowing hair loss</li>
 <li>Thicker, fuller hair over time, especially along the part and
 crown</li>
 </ul>
-<h2 id="how-to-use-it">How to use it</h2>
-<h3 id="topical-womens-rogaine-and-generics">Topical (Women’s Rogaine
+<h2 id="minoxidil-how-to-use-it">How to use it</h2>
+<h3 id="minoxidil-topical-womens-rogaine-and-generics">Topical (Women’s Rogaine
 and generics)</h3>
 <ul>
 <li><strong>5% foam:</strong> apply half a capful once a day to a dry
@@ -1310,7 +1310,7 @@ Wash your hands afterward.</li>
 <li>Hold off for 24 hours before and after hair coloring or chemical
 treatments.</li>
 </ul>
-<h3 id="oral-low-dose-tablet">Oral (low-dose tablet)</h3>
+<h3 id="minoxidil-oral-low-dose-tablet">Oral (low-dose tablet)</h3>
 <ul>
 <li>Take your tablet once a day at about the same time, with or without
 food.</li>
@@ -1319,7 +1319,7 @@ from the pharmacy makes this easy.</li>
 <li><strong>Missed dose:</strong> take it when you remember the same
 day. If it’s the next day, skip it. Don’t double up.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="minoxidil-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <div class="tw"><table>
 
@@ -1351,7 +1351,7 @@ for new ones.</td>
 </table></div>
 <p>Keep going for at least 6 months before judging results. If you stop,
 the hair you gained will gradually shed within a few months.</p>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="minoxidil-common-side-effects">Common side effects</h2>
 <p><strong>Topical:</strong></p>
 <ul>
 <li>Scalp itching, dryness, or flaking (the foam is usually gentler than
@@ -1367,11 +1367,11 @@ reverses if the dose is lowered)</li>
 <li>Feeling your heart beat faster, or lightheadedness when standing
 up</li>
 </ul>
-<h2 id="keep-pets-safe">Keep pets safe</h2>
+<h2 id="minoxidil-keep-pets-safe">Keep pets safe</h2>
 <p>Topical minoxidil is <strong>highly toxic to pets, especially
 cats</strong>, even in tiny amounts. Don’t let pets lick your scalp,
 hands, pillow, or bedding, and store it out of their reach.</p>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="minoxidil-when-to-get-help">When to get help</h2>
 <p><strong>Call 911 for</strong> chest pain, fainting, or trouble
 breathing.</p>
 <p><strong>Message us in the portal for:</strong></p>
@@ -1386,19 +1386,19 @@ gain</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-spironolactone" data-id="spironolactone" hidden><p class="eyebrow">Handout 14 · Next Chapter Clinic</p><h1>Spironolactone</h1>
+</div></article><article id="h-spironolactone" data-id="spironolactone" hidden><p class="eyebrow">Handout 14 · Next Chapter Clinic</p><h2 class="ht">Spironolactone</h2>
 <p>Spironolactone blocks the effects of androgens (hormones like
 testosterone) on your hair follicles and skin. It’s used for female
 pattern hair loss, adult acne, and unwanted facial hair, and it pairs
 well with minoxidil.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="spironolactone-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Slowing hair thinning and supporting regrowth</li>
 <li>Adult acne</li>
 <li>Unwanted facial or body hair</li>
 <li>Reducing ankle swelling from oral minoxidil</li>
 </ul>
-<h2 id="how-to-take-it">How to take it</h2>
+<h2 id="spironolactone-how-to-take-it">How to take it</h2>
 <ul>
 <li>Take it once a day (or split into two doses if prescribed), with
 food to avoid stomach upset.</li>
@@ -1408,11 +1408,11 @@ dose.</li>
 <li><strong>Missed dose:</strong> take it when you remember the same
 day. If it’s the next day, skip it. Don’t double up.</li>
 </ul>
-<h2 id="blood-tests">Blood tests</h2>
+<h2 id="spironolactone-blood-tests">Blood tests</h2>
 <p>Spironolactone can raise potassium. We check a blood test before you
 start, and may recheck 2–4 weeks after a dose increase, especially if
 you’re over 45 or take blood pressure medicines.</p>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="spironolactone-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <div class="tw"><table>
 <thead>
@@ -1436,7 +1436,7 @@ difference</h2>
 </tr>
 </tbody>
 </table></div>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="spironolactone-common-side-effects">Common side effects</h2>
 <ul>
 <li>Urinating more often</li>
 <li>Dizziness or lightheadedness when standing, so stand up slowly</li>
@@ -1445,7 +1445,7 @@ difference</h2>
 periods)</li>
 <li>Tiredness</li>
 </ul>
-<h2 id="important-safety-notes">Important safety notes</h2>
+<h2 id="spironolactone-important-safety-notes">Important safety notes</h2>
 <ul>
 <li><strong>Pregnancy:</strong> spironolactone can harm a developing
 baby. If there’s any chance you could become pregnant, use reliable
@@ -1458,7 +1458,7 @@ control with drospirenone (Yaz, Slynd).</li>
 <li>Stay hydrated. If you have vomiting or diarrhea and can’t keep
 fluids down, skip your dose that day.</li>
 </ul>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="spironolactone-when-to-get-help">When to get help</h2>
 <p><strong>Go to the emergency department for:</strong></p>
 <ul>
 <li>Muscle weakness, an irregular or very slow heartbeat, or tingling
@@ -1475,11 +1475,11 @@ fluids down, skip your dose that day.</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-finasteride" data-id="finasteride" hidden><p class="eyebrow">Handout 15 · Next Chapter Clinic</p><h1>Finasteride for Hair Loss</h1>
+</div></article><article id="h-finasteride" data-id="finasteride" hidden><p class="eyebrow">Handout 15 · Next Chapter Clinic</p><h2 class="ht">Finasteride for Hair Loss</h2>
 <p>Finasteride lowers DHT, the form of testosterone that shrinks hair
 follicles. For women after menopause, it can slow thinning and improve
 hair density, especially combined with minoxidil.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="finasteride-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Slowing female pattern hair loss</li>
 <li>Thicker hair along the part and crown over time</li>
@@ -1487,14 +1487,14 @@ hair density, especially combined with minoxidil.</p>
 <p>Finasteride is FDA-approved for men’s hair loss and used off-label
 for women. It’s prescribed for women who are past menopause or who can’t
 become pregnant.</p>
-<h2 id="how-to-take-it">How to take it</h2>
+<h2 id="finasteride-how-to-take-it">How to take it</h2>
 <ul>
 <li>1 tablet once a day, with or without food, at about the same time
 each day.</li>
 <li><strong>Missed dose:</strong> skip it and take your next dose as
 usual. Don’t double up.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="finasteride-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <div class="tw"><table>
 <thead>
@@ -1516,7 +1516,7 @@ difference</h2>
 </table></div>
 <p>If you stop, any improvement gradually reverses over the following
 months.</p>
-<h2 id="possible-side-effects">Possible side effects</h2>
+<h2 id="finasteride-possible-side-effects">Possible side effects</h2>
 <p>Most women have few side effects. Some notice:</p>
 <ul>
 <li>Lower sex drive</li>
@@ -1524,7 +1524,7 @@ months.</p>
 <li>Breast tenderness</li>
 <li>Headache</li>
 </ul>
-<h2 id="important-safety-notes">Important safety notes</h2>
+<h2 id="finasteride-important-safety-notes">Important safety notes</h2>
 <ul>
 <li><strong>Pregnancy:</strong> finasteride can cause birth defects in a
 male baby. It must never be taken, or even handled as a crushed or
@@ -1534,7 +1534,7 @@ have been reported. Tell us right away about any change in mood.</li>
 <li>Don’t donate blood while taking finasteride or for 1 month after
 stopping.</li>
 </ul>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="finasteride-when-to-get-help">When to get help</h2>
 <p><strong>Call or text 988, or call 911 if you are in danger,</strong>
 for thoughts of suicide or harming yourself.</p>
 <p><strong>Message us in the portal for:</strong></p>
@@ -1547,12 +1547,12 @@ for thoughts of suicide or harming yourself.</p>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-nutrition-protein" data-id="nutrition-protein" hidden><p class="eyebrow">Handout 16 · Next Chapter Clinic</p><h1>Nutrition and Protein in Midlife</h1>
+</div></article><article id="h-nutrition-protein" data-id="nutrition-protein" hidden><p class="eyebrow">Handout 16 · Next Chapter Clinic</p><h2 class="ht">Nutrition and Protein in Midlife</h2>
 <p>As estrogen falls, your body loses muscle more easily, stores more
 fat around the middle, and becomes less sensitive to insulin. Eating
 enough protein and fiber, and limiting alcohol, are the changes that
 make the biggest difference.</p>
-<h2 id="protein-the-foundation">Protein: the foundation</h2>
+<h2 id="nutrition-protein-protein-the-foundation">Protein: the foundation</h2>
 <p>Protein protects your muscle, bones, hair, and metabolism, and it
 keeps you full longer.</p>
 <ul>
@@ -1609,7 +1609,7 @@ protein.</li>
 </tr>
 </tbody>
 </table></div>
-<h2 id="fiber-for-gut-health-blood-sugar-and-cholesterol">Fiber: for gut
+<h2 id="nutrition-protein-fiber-for-gut-health-blood-sugar-and-cholesterol">Fiber: for gut
 health, blood sugar, and cholesterol</h2>
 <ul>
 <li>Fill half your plate with vegetables.</li>
@@ -1617,7 +1617,7 @@ health, blood sugar, and cholesterol</h2>
 grains.</li>
 <li>Increase fiber slowly and drink more water to avoid bloating.</li>
 </ul>
-<h2 id="build-a-balanced-plate">Build a balanced plate</h2>
+<h2 id="nutrition-protein-build-a-balanced-plate">Build a balanced plate</h2>
 <ul>
 <li><strong>¼ plate:</strong> protein</li>
 <li><strong>½ plate:</strong> vegetables and fruit</li>
@@ -1628,14 +1628,14 @@ avocado, nuts, seeds)</li>
 <p>A Mediterranean-style eating pattern (fish, olive oil, vegetables,
 beans, nuts, and whole grains) has the strongest evidence for heart and
 brain health.</p>
-<h2 id="alcohol">Alcohol</h2>
+<h2 id="nutrition-protein-alcohol">Alcohol</h2>
 <ul>
 <li>Alcohol can trigger hot flashes, disrupt sleep, and raise breast
 cancer risk.</li>
 <li>Less is better. If you drink, keep it to no more than 1 drink a day,
 and have several alcohol-free days each week.</li>
 </ul>
-<h2 id="if-youre-taking-a-glp-1-medication">If you’re taking a GLP-1
+<h2 id="nutrition-protein-if-youre-taking-a-glp-1-medication">If you’re taking a GLP-1
 medication</h2>
 <ul>
 <li>Eat protein first at every meal. Your smaller appetite makes this
@@ -1645,7 +1645,7 @@ even more important to protect your muscle.</li>
 <li>Drink plenty of water; dehydration is common.</li>
 <li>Limit greasy and fried foods, which worsen nausea.</li>
 </ul>
-<h2 id="simple-swaps">Simple swaps</h2>
+<h2 id="nutrition-protein-simple-swaps">Simple swaps</h2>
 <div class="tw"><table>
 
 <thead>
@@ -1682,12 +1682,12 @@ vegetables</td>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-strength-bone-health" data-id="strength-bone-health" hidden><p class="eyebrow">Handout 17 · Next Chapter Clinic</p><h1>Strength Training and Bone Health</h1>
+</div></article><article id="h-strength-bone-health" data-id="strength-bone-health" hidden><p class="eyebrow">Handout 17 · Next Chapter Clinic</p><h2 class="ht">Strength Training and Bone Health</h2>
 <p>Women can lose up to 10% of their bone density in the first 5–7 years
 after menopause, and muscle declines too. Strength training is the
 single best thing you can do to protect both, along with enough calcium,
 vitamin D, and protein.</p>
-<h2 id="why-it-matters">Why it matters</h2>
+<h2 id="strength-bone-health-why-it-matters">Why it matters</h2>
 <ul>
 <li>Strength training builds muscle, which keeps your metabolism up and
 protects your joints.</li>
@@ -1696,7 +1696,7 @@ protects your joints.</li>
 fractures.</li>
 <li>It also improves blood sugar, mood, and sleep.</li>
 </ul>
-<h2 id="getting-started">Getting started</h2>
+<h2 id="strength-bone-health-getting-started">Getting started</h2>
 <p>Aim for <strong>2–3 strength sessions a week</strong>, working all
 major muscle groups, plus regular walking or other activity on most
 days.</p>
@@ -1730,7 +1730,7 @@ days.</p>
 </tr>
 </tbody>
 </table></div>
-<h3 id="how-heavy">How heavy?</h3>
+<h3 id="strength-bone-health-how-heavy">How heavy?</h3>
 <ul>
 <li>Choose a weight you can lift 8–12 times with good form, where the
 last 2 reps feel hard.</li>
@@ -1738,11 +1738,11 @@ last 2 reps feel hard.</li>
 heavier over time is what builds bone.</li>
 <li>Bodyweight and resistance bands count when you’re starting out.</li>
 </ul>
-<h3 id="impact-helps-bones-too">Impact helps bones too</h3>
+<h3 id="strength-bone-health-impact-helps-bones-too">Impact helps bones too</h3>
 <p>If your joints allow, add short bursts of impact a few times a week,
 such as brisk walking with a few jogging intervals, stair climbing, or
 small jumps.</p>
-<h3 id="safety">Safety</h3>
+<h3 id="strength-bone-health-safety">Safety</h3>
 <ul>
 <li>Start light and learn good form. A trainer or physical therapist can
 help, especially at first.</li>
@@ -1751,7 +1751,7 @@ with weight, and ask us about a supervised program.</li>
 <li>Stop if you feel sharp pain, chest pain, or shortness of
 breath.</li>
 </ul>
-<h2 id="calcium">Calcium</h2>
+<h2 id="strength-bone-health-calcium">Calcium</h2>
 <ul>
 <li>Aim for about <strong>1,200 mg a day</strong>, mostly from food. Too
 much from supplements can raise the risk of kidney stones.</li>
@@ -1761,20 +1761,20 @@ sardines with bones, tofu made with calcium, leafy greens.</li>
 <li>If you take a supplement to fill the gap, take no more than 500 mg
 at a time, with food.</li>
 </ul>
-<h2 id="vitamin-d">Vitamin D</h2>
+<h2 id="strength-bone-health-vitamin-d">Vitamin D</h2>
 <ul>
 <li>Helps your body absorb calcium. Most adults need 600–800 IU a day,
 and more if your level is low.</li>
 <li>We’ll check your level and tell you if you need a supplement.</li>
 </ul>
-<h2 id="bone-density-testing">Bone density testing</h2>
+<h2 id="strength-bone-health-bone-density-testing">Bone density testing</h2>
 <ul>
 <li>A DXA scan is recommended at age 65, or earlier if you have risk
 factors such as early menopause, a past fracture, low body weight,
 smoking, or long-term steroid use.</li>
 <li>Hormone therapy helps prevent bone loss while you take it.</li>
 </ul>
-<h2 id="other-ways-to-protect-your-bones">Other ways to protect your
+<h2 id="strength-bone-health-other-ways-to-protect-your-bones">Other ways to protect your
 bones</h2>
 <ul>
 <li>Don’t smoke.</li>
@@ -1787,12 +1787,12 @@ bathroom.</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-sleep-hot-flash-tips" data-id="sleep-hot-flash-tips" hidden><p class="eyebrow">Handout 18 · Next Chapter Clinic</p><h1>Sleep and Hot Flash Tips</h1>
+</div></article><article id="h-sleep-hot-flash-tips" data-id="sleep-hot-flash-tips" hidden><p class="eyebrow">Handout 18 · Next Chapter Clinic</p><h2 class="ht">Sleep and Hot Flash Tips</h2>
 <p>Sleep problems are one of the most common complaints in perimenopause
 and menopause, often driven by night sweats, anxiety, or changing
 hormones. These everyday strategies work alongside any treatment we’ve
 started.</p>
-<h2 id="cool-down-hot-flashes">Cool down hot flashes</h2>
+<h2 id="sleep-hot-flash-tips-cool-down-hot-flashes">Cool down hot flashes</h2>
 <ul>
 <li><strong>Dress in layers</strong> you can take off quickly; choose
 breathable cotton or moisture-wicking fabrics.</li>
@@ -1811,7 +1811,7 @@ therapy (CBT) and clinical hypnosis both reduce how much hot flashes
 bother you. Ask us for a referral or app suggestions.</p>
 <p><strong>Skip:</strong> black cohosh, soy supplements, and evening
 primrose oil haven’t been shown to work better than placebo.</p>
-<h2 id="build-better-sleep">Build better sleep</h2>
+<h2 id="sleep-hot-flash-tips-build-better-sleep">Build better sleep</h2>
 <div class="tw"><table>
 
 <thead>
@@ -1855,7 +1855,7 @@ primrose oil haven’t been shown to work better than placebo.</p>
 </tr>
 </tbody>
 </table></div>
-<h2 id="if-you-cant-fall-back-asleep">If you can’t fall back asleep</h2>
+<h2 id="sleep-hot-flash-tips-if-you-cant-fall-back-asleep">If you can’t fall back asleep</h2>
 <ul>
 <li>If you’re awake for more than about 20 minutes, get up and do
 something calm in dim light, like reading or listening to something
@@ -1863,11 +1863,11 @@ quiet. Go back to bed when you feel sleepy.</li>
 <li>Don’t watch the clock. Turn it away from you.</li>
 <li>Keep a notepad by your bed to write down worries.</li>
 </ul>
-<h2 id="cbt-for-insomnia-cbt-i">CBT for insomnia (CBT-I)</h2>
+<h2 id="sleep-hot-flash-tips-cbt-for-insomnia-cbt-i">CBT for insomnia (CBT-I)</h2>
 <p>CBT-I is the most effective long-term treatment for insomnia, more
 effective than sleeping pills. It’s available through therapists and
 digital programs. Ask us for options.</p>
-<h2 id="when-to-tell-us">When to tell us</h2>
+<h2 id="sleep-hot-flash-tips-when-to-tell-us">When to tell us</h2>
 <p>Message us in the portal if:</p>
 <ul>
 <li>You snore loudly, gasp or stop breathing during sleep, or feel very
@@ -1881,11 +1881,11 @@ more common after menopause</li>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-mood-brain-fog-stress" data-id="mood-brain-fog-stress" hidden><p class="eyebrow">Handout 19 · Next Chapter Clinic</p><h1>Mood, Brain Fog, and Stress</h1>
+</div></article><article id="h-mood-brain-fog-stress" data-id="mood-brain-fog-stress" hidden><p class="eyebrow">Handout 19 · Next Chapter Clinic</p><h2 class="ht">Mood, Brain Fog, and Stress</h2>
 <p>Irritability, anxiety, low mood, and trouble concentrating are common
 in perimenopause, often before hot flashes start. They’re real, they’re
 linked to changing hormones and poor sleep, and they’re treatable.</p>
-<h2 id="whats-normal">What’s normal</h2>
+<h2 id="mood-brain-fog-stress-whats-normal">What’s normal</h2>
 <ul>
 <li>Mood swings, irritability, or feeling “not like yourself”</li>
 <li>New or worse anxiety, sometimes with a racing heart</li>
@@ -1895,7 +1895,7 @@ focusing</li>
 </ul>
 <p>Brain fog in menopause is common and, for most women, improves after
 the transition. It is not a sign of dementia.</p>
-<h2 id="what-helps">What helps</h2>
+<h2 id="mood-brain-fog-stress-what-helps">What helps</h2>
 <div class="tw"><table>
 
 <thead>
@@ -1940,7 +1940,7 @@ mild symptoms</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="everyday-brain-fog-tips">Everyday brain fog tips</h2>
+<h2 id="mood-brain-fog-stress-everyday-brain-fog-tips">Everyday brain fog tips</h2>
 <ul>
 <li>Write things down using lists, calendars, and phone reminders.</li>
 <li>Do one thing at a time instead of multitasking.</li>
@@ -1949,7 +1949,7 @@ mild symptoms</td>
 <li>Keep learning. A new skill, language, or hobby builds brain
 reserve.</li>
 </ul>
-<h2 id="managing-stress">Managing stress</h2>
+<h2 id="mood-brain-fog-stress-managing-stress">Managing stress</h2>
 <ul>
 <li><strong>Breathe:</strong> slow breathing (in for 5 seconds, out for
 5 seconds) calms your nervous system within minutes.</li>
@@ -1962,7 +1962,7 @@ way you schedule appointments.</li>
 <li><strong>Try mindfulness:</strong> free apps and short guided
 practices can help.</li>
 </ul>
-<h2 id="when-to-reach-out">When to reach out</h2>
+<h2 id="mood-brain-fog-stress-when-to-reach-out">When to reach out</h2>
 <p><strong>Call or text 988 right away, or call 911 if you are in
 danger,</strong> if you have thoughts of suicide or harming
 yourself.</p>
@@ -1980,19 +1980,19 @@ midlife are common and very treatable.</p>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-flibanserin" data-id="flibanserin" hidden><p class="eyebrow">Handout 21 · Next Chapter Clinic</p><h1>Addyi (Flibanserin) for Low Desire</h1>
+</div></article><article id="h-flibanserin" data-id="flibanserin" hidden><p class="eyebrow">Handout 21 · Next Chapter Clinic</p><h2 class="ht">Addyi (Flibanserin) for Low Desire</h2>
 <p>Addyi is a nightly pill that works on brain chemicals involved in
 sexual desire. It’s FDA-approved for low desire in women before
 menopause, and we also prescribe it to women in perimenopause and after
 menopause.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="flibanserin-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Low interest in sex that bothers you</li>
 <li>More satisfying sexual experiences for some women</li>
 </ul>
 <p>Addyi isn’t a hormone and doesn’t work like Viagra. It needs to be
 taken every night, not just before sex.</p>
-<h2 id="how-to-take-it">How to take it</h2>
+<h2 id="flibanserin-how-to-take-it">How to take it</h2>
 <ul>
 <li>Take 1 tablet every night <strong>at bedtime</strong>, never during
 the day.</li>
@@ -2000,7 +2000,7 @@ the day.</li>
 <li><strong>Missed dose:</strong> skip it and take your next dose at
 bedtime the following night. Don’t double up.</li>
 </ul>
-<h2 id="alcohol-rules">Alcohol rules</h2>
+<h2 id="flibanserin-alcohol-rules">Alcohol rules</h2>
 <p>Addyi plus alcohol can cause a sudden drop in blood pressure and
 fainting.</p>
 <ul>
@@ -2009,11 +2009,11 @@ bedtime dose.</li>
 <li>If you’ve had <strong>3 or more drinks</strong> that evening,
 <strong>skip</strong> that night’s dose.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="flibanserin-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <p>Addyi works gradually. Most women who benefit notice a change within
 4–8 weeks. If you notice no improvement by 8 weeks, we’ll stop it.</p>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="flibanserin-common-side-effects">Common side effects</h2>
 <ul>
 <li>Dizziness or sleepiness</li>
 <li>Nausea</li>
@@ -2022,7 +2022,7 @@ difference</h2>
 </ul>
 <p>Don’t drive or do anything that needs you to be alert for at least 6
 hours after your dose, and until you know how it affects you.</p>
-<h2 id="medicines-and-foods-to-avoid">Medicines and foods to avoid</h2>
+<h2 id="flibanserin-medicines-and-foods-to-avoid">Medicines and foods to avoid</h2>
 <p>Some medicines and foods raise the level of Addyi in your blood and
 are not safe with it, including:</p>
 <ul>
@@ -2034,7 +2034,7 @@ verapamil</li>
 </ul>
 <p>Tell us and your pharmacist before starting any new medicine,
 supplement, or herbal product.</p>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="flibanserin-when-to-get-help">When to get help</h2>
 <p><strong>Call 911 for</strong> fainting with an injury, or if you
 can’t be woken.</p>
 <p><strong>Lie down and message us if you feel</strong> lightheaded or
@@ -2049,18 +2049,18 @@ faint. Stand up slowly after resting.</p>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-bremelanotide" data-id="bremelanotide" hidden><p class="eyebrow">Handout 22 · Next Chapter Clinic</p><h1>Vyleesi (Bremelanotide) for Low Desire</h1>
+</div></article><article id="h-bremelanotide" data-id="bremelanotide" hidden><p class="eyebrow">Handout 22 · Next Chapter Clinic</p><h2 class="ht">Vyleesi (Bremelanotide) for Low Desire</h2>
 <p>Vyleesi is an injection you use only when you want it, before sexual
 activity. It works on brain pathways involved in sexual desire. It’s
 FDA-approved for low desire in women before menopause, and we also
 prescribe it to women in perimenopause and after menopause.</p>
-<h2 id="what-it-can-help-with">What it can help with</h2>
+<h2 id="bremelanotide-what-it-can-help-with">What it can help with</h2>
 <ul>
 <li>Low interest in sex that bothers you</li>
 <li>Feeling more receptive and interested in the moment</li>
 </ul>
 <p>Vyleesi isn’t a hormone and isn’t taken daily.</p>
-<h2 id="how-to-use-it">How to use it</h2>
+<h2 id="bremelanotide-how-to-use-it">How to use it</h2>
 <ul>
 <li>Inject 1 autoinjector under the skin of your <strong>belly</strong>
 (at least 2 inches from your belly button) or <strong>thigh</strong>, at
@@ -2072,12 +2072,12 @@ autoinjector.</li>
 hours</strong> and no more than <strong>8 doses a month</strong>.</li>
 <li>Store at room temperature, out of direct sunlight.</li>
 </ul>
-<h2 id="when-youll-notice-a-difference">When you’ll notice a
+<h2 id="bremelanotide-when-youll-notice-a-difference">When you’ll notice a
 difference</h2>
 <p>Effects begin within about an hour of a dose and can last several
 hours. Give it a fair try over 8 weeks. If you notice no improvement by
 then, we’ll stop it.</p>
-<h2 id="common-side-effects">Common side effects</h2>
+<h2 id="bremelanotide-common-side-effects">Common side effects</h2>
 <ul>
 <li><strong>Nausea:</strong> affects about 4 in 10 women, mostly with
 the first dose, and usually gets better with later doses. If it bothers
@@ -2086,7 +2086,7 @@ you, ask us about an anti-nausea medicine to take beforehand.</li>
 <li>Headache</li>
 <li>Redness or tenderness where you inject</li>
 </ul>
-<h2 id="blood-pressure">Blood pressure</h2>
+<h2 id="bremelanotide-blood-pressure">Blood pressure</h2>
 <p>Vyleesi can briefly raise your blood pressure and slow your heart
 rate for up to 12 hours after a dose.</p>
 <ul>
@@ -2095,18 +2095,18 @@ reading with us.</li>
 <li>Don’t use Vyleesi if your blood pressure is high or not controlled,
 or if you have heart disease.</li>
 </ul>
-<h2 id="skin-darkening">Skin darkening</h2>
+<h2 id="bremelanotide-skin-darkening">Skin darkening</h2>
 <p>Frequent use can cause darker patches of skin on the face, gums, or
 breasts. This is more likely with more than 8 doses a month, and it may
 not fade after stopping. Tell us if you notice it.</p>
-<h2 id="medicines-to-check-first">Medicines to check first</h2>
+<h2 id="bremelanotide-medicines-to-check-first">Medicines to check first</h2>
 <ul>
 <li>Vyleesi slows digestion and can change how well some pills are
 absorbed.</li>
 <li>It lowers the level of naltrexone taken by mouth (used for alcohol
 or opioid use disorder). Don’t use the two together.</li>
 </ul>
-<h2 id="when-to-get-help">When to get help</h2>
+<h2 id="bremelanotide-when-to-get-help">When to get help</h2>
 <p><strong>Call 911 for</strong> chest pain, a severe headache with
 vision changes, or fainting.</p>
 <p><strong>Message us in the portal for:</strong></p>
@@ -2120,7 +2120,7 @@ vision changes, or fainting.</p>
 <div class="foot">
 <p><strong>Questions?</strong> Message us through the patient portal. We reply within 2 business days. The portal is not monitored for emergencies; call 911. For a mental health crisis, call or text 988.</p>
 <p><em>Next Chapter Clinic is led by Megan Nelson, CNM, MSCP. Next Chapter Management LLC provides administrative support services. All clinical services are delivered through an independent, midwife-led, physician-owned medical practice. This handout is general education; always follow the instructions your provider gave you.</em></p>
-</div></article><article id="h-michigan-resources" data-id="michigan-resources" hidden><p class="eyebrow">Handout 23 · Next Chapter Clinic</p><h1>Finding Care in Michigan</h1>
+</div></article><article id="h-michigan-resources" data-id="michigan-resources" hidden><p class="eyebrow">Handout 23 · Next Chapter Clinic</p><h2 class="ht">Finding Care in Michigan</h2>
 <p>These directories and services can help you find support that works
 alongside your care with us. Most let you search by ZIP code, insurance,
 and whether a provider offers virtual visits, so you can find someone
@@ -2128,7 +2128,7 @@ near you or anywhere in Michigan.</p>
 <p><em>This list is for your convenience. It is not an endorsement, and
 our practice has no financial relationship with any provider or service
 listed. Last reviewed October 2026.</em></p>
-<h2 id="in-a-crisis">In a crisis</h2>
+<h2 id="michigan-resources-in-a-crisis">In a crisis</h2>
 <ul>
 <li><strong>988 Suicide &amp; Crisis Lifeline:</strong> call or text
 988, any time. In Michigan, calls are answered by the Michigan Crisis
@@ -2136,7 +2136,7 @@ and Access Line (MiCAL).</li>
 <li><strong>Emergency:</strong> call 911 or go to the nearest emergency
 department.</li>
 </ul>
-<h2 id="mental-health">Mental health</h2>
+<h2 id="michigan-resources-mental-health">Mental health</h2>
 <div class="tw"><table>
 
 <thead>
@@ -2174,7 +2174,7 @@ relationships.</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="sleep">Sleep</h2>
+<h2 id="michigan-resources-sleep">Sleep</h2>
 <div class="tw"><table>
 
 <thead>
@@ -2199,7 +2199,7 @@ virtual.</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="pelvic-floor-and-sexual-health">Pelvic floor and sexual
+<h2 id="michigan-resources-pelvic-floor-and-sexual-health">Pelvic floor and sexual
 health</h2>
 <div class="tw"><table>
 
@@ -2229,7 +2229,7 @@ or pain with sex. These visits are in person.</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="nutrition">Nutrition</h2>
+<h2 id="michigan-resources-nutrition">Nutrition</h2>
 <div class="tw"><table>
 
 <thead>
@@ -2253,7 +2253,7 @@ like weight management or menopause.</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="primary-care-and-obgyn">Primary care and OB/GYN</h2>
+<h2 id="michigan-resources-primary-care-and-obgyn">Primary care and OB/GYN</h2>
 <p>Annual exams, Pap tests, mammograms, bone density scans, and
 in-person exams happen with your primary care provider or OB/GYN. If you
 need one, start with your insurance company’s online directory to find
@@ -2271,13 +2271,13 @@ Michigan’s major health systems:</p>
 <strong>211</strong> or visit <strong>mi211.org</strong> to find
 low-cost clinics, community health centers, and other local
 services.</p>
-<h2 id="menopause-trained-clinicians-near-you">Menopause-trained
+<h2 id="michigan-resources-menopause-trained-clinicians-near-you">Menopause-trained
 clinicians near you</h2>
 <p>The <strong>Menopause Society’s practitioner finder</strong>
 (menopause.org) lists clinicians certified in menopause care. It can
 help if you’d like an in-person provider nearby to work with alongside
 us.</p>
-<h2 id="functional-and-integrative-medicine">Functional and integrative
+<h2 id="michigan-resources-functional-and-integrative-medicine">Functional and integrative
 medicine</h2>
 <p>If you’re interested in exploring functional medicine, the
 <strong>Institute for Functional Medicine</strong> has a practitioner
@@ -2304,7 +2304,7 @@ your current plan.</p>
   var links = document.querySelectorAll(".grp a");
   var pick = document.getElementById("pick");
   var prev = document.getElementById("prev"), next = document.getElementById("next");
-  function titleOf(id) { var a = document.getElementById("h-" + id); return a ? a.querySelector("h1").textContent.replace(/\s+—\s+Your Guide$/, "") : ""; }
+  function titleOf(id) { var a = document.getElementById("h-" + id); return a ? a.querySelector(".ht").textContent.replace(/\s+—\s+Your Guide$/, "") : ""; }
   function show(id, scroll) {
     if (ids.indexOf(id) < 0) id = "estradiol";
     arts.forEach(function (a) { a.hidden = a.dataset.id !== id; });
